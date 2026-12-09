@@ -1,0 +1,202 @@
+[gd_scene load_steps=30 format=2]
+
+[ext_resource path="res://SPRITES/PLAYER/Run.png" type="Texture" id=1]
+[ext_resource path="res://SCRIPTS/player.gd" type="Script" id=2]
+[ext_resource path="res://SPRITES/PLAYER/Fall.png" type="Texture" id=3]
+[ext_resource path="res://SPRITES/PLAYER/Jump.png" type="Texture" id=4]
+[ext_resource path="res://SPRITES/PLAYER/hit.png" type="Texture" id=5]
+[ext_resource path="res://AUDIO/morte.wav" type="AudioStream" id=6]
+[ext_resource path="res://AUDIO/hit-inimigo.wav" type="AudioStream" id=7]
+[ext_resource path="res://AUDIO/pulo.wav" type="AudioStream" id=8]
+[ext_resource path="res://AUDIO/hit_1.mp3" type="AudioStream" id=9]
+
+[sub_resource type="AtlasTexture" id=17]
+atlas = ExtResource( 1 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=16]
+atlas = ExtResource( 4 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=15]
+atlas = ExtResource( 3 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=2]
+atlas = ExtResource( 1 )
+region = Rect2( 0, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=3]
+atlas = ExtResource( 1 )
+region = Rect2( 32, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=4]
+atlas = ExtResource( 1 )
+region = Rect2( 64, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=5]
+atlas = ExtResource( 1 )
+region = Rect2( 96, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=6]
+atlas = ExtResource( 1 )
+region = Rect2( 128, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=7]
+atlas = ExtResource( 1 )
+region = Rect2( 160, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=8]
+atlas = ExtResource( 1 )
+region = Rect2( 192, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=9]
+atlas = ExtResource( 1 )
+region = Rect2( 224, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=10]
+atlas = ExtResource( 1 )
+region = Rect2( 256, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=11]
+atlas = ExtResource( 1 )
+region = Rect2( 288, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=12]
+atlas = ExtResource( 1 )
+region = Rect2( 320, 0, 32, 32 )
+
+[sub_resource type="AtlasTexture" id=13]
+atlas = ExtResource( 1 )
+region = Rect2( 352, 0, 32, 32 )
+
+[sub_resource type="SpriteFrames" id=14]
+animations = [ {
+"frames": [ SubResource( 17 ) ],
+"loop": true,
+"name": "idle",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 5 ) ],
+"loop": true,
+"name": "tomardano",
+"speed": 1.01
+}, {
+"frames": [ SubResource( 16 ), ExtResource( 4 ) ],
+"loop": true,
+"name": "pular",
+"speed": 24.0
+}, {
+"frames": [ SubResource( 15 ) ],
+"loop": true,
+"name": "cair",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 2 ), SubResource( 3 ), SubResource( 4 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 8 ), SubResource( 9 ), SubResource( 10 ), SubResource( 11 ), SubResource( 12 ), SubResource( 13 ) ],
+"loop": true,
+"name": "andar",
+"speed": 5.0
+} ]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 9.5, 12.125 )
+
+[sub_resource type="RectangleShape2D" id=18]
+extents = Vector2( 8.5, 1.75 )
+
+[sub_resource type="RectangleShape2D" id=19]
+extents = Vector2( 10.5, 12.25 )
+
+[sub_resource type="RectangleShape2D" id=20]
+extents = Vector2( 11, 13.5 )
+
+[node name="Player" type="KinematicBody2D"]
+position = Vector2( 76, 193 )
+collision_layer = 4097
+collision_mask = 1731
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_horizontal_guides_": [  ]
+}
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2( 30, -12 )
+offset = Vector2( 30, 0 )
+current = true
+zoom = Vector2( 0.5, 0.5 )
+limit_left = -36
+limit_top = -10000012
+limit_bottom = 600
+limit_smoothed = true
+drag_margin_h_enabled = true
+drag_margin_v_enabled = true
+smoothing_enabled = true
+offset_h = 1.0
+offset_v = 0.81
+drag_margin_left = 0.31
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+position = Vector2( 53.3342, 1.74561 )
+scale = Vector2( 0.942709, 0.932291 )
+frames = SubResource( 14 )
+animation = "tomardano"
+offset = Vector2( 21.8333, -14.8333 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+light_mask = 80
+position = Vector2( 74.5, -11.2917 )
+shape = SubResource( 1 )
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2( 53, 3.83331 )
+collision_layer = 18
+collision_mask = 17
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+modulate = Color( 0, 0, 0, 1 )
+position = Vector2( 21.5, -4 )
+shape = SubResource( 18 )
+
+[node name="HURTBOX" type="Area2D" parent="."]
+modulate = Color( 0, 0, 0, 1 )
+position = Vector2( 53, 3.83331 )
+collision_layer = 16388
+collision_mask = 16384
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HURTBOX"]
+modulate = Color( 0.996078, 0.921569, 0.101961, 1 )
+light_mask = 4
+position = Vector2( 21.5, -16.25 )
+shape = SubResource( 19 )
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="pulo" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 8 )
+bus = "New Bus"
+
+[node name="morte" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 6 )
+
+[node name="dano" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 9 )
+
+[node name="KILL" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 7 )
+
+[node name="Area2D2" type="Area2D" parent="."]
+collision_layer = 1536
+collision_mask = 1536
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2( 75, -12.5 )
+shape = SubResource( 20 )
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_Area2D_area_entered"]
+[connection signal="area_entered" from="HURTBOX" to="." method="_on_HURTBOX_area_entered"]

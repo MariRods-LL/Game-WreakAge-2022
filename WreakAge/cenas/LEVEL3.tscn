@@ -1,0 +1,495 @@
+[gd_scene load_steps=26 format=2]
+
+[ext_resource path="res://cenas/goal.tscn" type="PackedScene" id=1]
+[ext_resource path="res://SPRITES/BACKGROUND/segunda fase.png" type="Texture" id=2]
+[ext_resource path="res://cenas/player.tscn" type="PackedScene" id=3]
+[ext_resource path="res://cenas/enemy.tscn" type="PackedScene" id=4]
+[ext_resource path="res://SPRITES/ITEMS/pixil-frame-0 (10).png" type="Texture" id=5]
+[ext_resource path="res://cenas/tile.tres" type="TileSet" id=6]
+[ext_resource path="res://cenas/HUD1ORI.tscn" type="PackedScene" id=7]
+[ext_resource path="res://SPRITES/BACKGROUND/areia.png" type="Texture" id=8]
+[ext_resource path="res://cenas/Almas.tscn" type="PackedScene" id=9]
+[ext_resource path="res://SPRITES/BACKGROUND/mumia.png" type="Texture" id=10]
+[ext_resource path="res://SPRITES/BACKGROUND/areia pikena.png" type="Texture" id=11]
+[ext_resource path="res://SPRITES/BACKGROUND/Placas areia baixo.png" type="Texture" id=12]
+[ext_resource path="res://cenas/transtion_in.tscn" type="PackedScene" id=13]
+[ext_resource path="res://cenas/transtion_out.tscn" type="PackedScene" id=14]
+[ext_resource path="res://AUDIO/musica da areia 2.mp3" type="AudioStream" id=15]
+
+[sub_resource type="GDScript" id=1]
+script/source = "extends Area2D
+
+func _ready():
+	connect(\"body_entered\", self, \"_on_body_entered\")
+	
+func _on_body_entered(_body):
+	Global.fruits = 0
+	get_tree().change_scene(\"res://cenas/scene_Game_over.tscn\")
+"
+
+[sub_resource type="RectangleShape2D" id=2]
+extents = Vector2( 3392.5, 36 )
+
+[sub_resource type="RectangleShape2D" id=4]
+extents = Vector2( 78.5, 17.5 )
+
+[sub_resource type="RectangleShape2D" id=5]
+extents = Vector2( 63, 18.5 )
+
+[sub_resource type="RectangleShape2D" id=6]
+extents = Vector2( 110, 22 )
+
+[sub_resource type="RectangleShape2D" id=7]
+extents = Vector2( 94.5, 15.5 )
+
+[sub_resource type="RectangleShape2D" id=8]
+extents = Vector2( 108.75, 18.5 )
+
+[sub_resource type="RectangleShape2D" id=9]
+extents = Vector2( 76, 10 )
+
+[sub_resource type="RectangleShape2D" id=10]
+extents = Vector2( 119, 29 )
+
+[sub_resource type="RectangleShape2D" id=11]
+extents = Vector2( 53, 10 )
+
+[node name="Node2D" type="Node2D"]
+
+[node name="items e props" type="Node2D" parent="."]
+
+[node name="Sprite" type="Sprite" parent="items e props"]
+position = Vector2( 587, -852 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 5 )
+
+[node name="Sprite2" type="Sprite" parent="items e props"]
+position = Vector2( 361, -633 )
+texture = ExtResource( 5 )
+
+[node name="Sprite39" type="Sprite" parent="items e props"]
+position = Vector2( 920, -414 )
+texture = ExtResource( 5 )
+
+[node name="Sprite3" type="Sprite" parent="items e props"]
+position = Vector2( 1317, -326 )
+texture = ExtResource( 5 )
+
+[node name="Sprite40" type="Sprite" parent="items e props"]
+position = Vector2( 1771, -171 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 12 )
+
+[node name="Sprite43" type="Sprite" parent="items e props"]
+position = Vector2( 70, -48 )
+texture = ExtResource( 12 )
+
+[node name="Sprite4" type="Sprite" parent="items e props"]
+position = Vector2( 1166, -47 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 5 )
+
+[node name="Sprite44" type="Sprite" parent="items e props"]
+position = Vector2( 377, -48 )
+scale = Vector2( -1, 1 )
+texture = ExtResource( 5 )
+
+[node name="Sprite41" type="Sprite" parent="items e props"]
+position = Vector2( 1490, -19 )
+scale = Vector2( -1, 1.14031 )
+texture = ExtResource( 5 )
+
+[node name="Sprite38" type="Sprite" parent="items e props"]
+position = Vector2( 567, -480 )
+texture = ExtResource( 5 )
+
+[node name="Sprite6" type="Sprite" parent="items e props"]
+position = Vector2( 810, 511 )
+texture = ExtResource( 5 )
+
+[node name="Sprite7" type="Sprite" parent="items e props"]
+position = Vector2( 206, -729 )
+texture = ExtResource( 8 )
+
+[node name="Sprite8" type="Sprite" parent="items e props"]
+position = Vector2( 685, -845 )
+rotation = -0.475352
+texture = ExtResource( 10 )
+
+[node name="Sprite23" type="Sprite" parent="items e props"]
+position = Vector2( 839, -415 )
+rotation = -0.475352
+texture = ExtResource( 10 )
+
+[node name="Sprite31" type="Sprite" parent="items e props"]
+position = Vector2( 522, -31 )
+rotation = 0.559661
+texture = ExtResource( 10 )
+
+[node name="Sprite5" type="Sprite" parent="items e props"]
+position = Vector2( 572, 18 )
+rotation = 3.14159
+scale = Vector2( 1, -1 )
+texture = ExtResource( 5 )
+
+[node name="Sprite9" type="Sprite" parent="items e props"]
+position = Vector2( 705, -899 )
+rotation = -0.0074843
+texture = ExtResource( 8 )
+
+[node name="Sprite10" type="Sprite" parent="items e props"]
+position = Vector2( 640, -516 )
+rotation = -0.0074843
+texture = ExtResource( 8 )
+
+[node name="Sprite29" type="Sprite" parent="items e props"]
+position = Vector2( 891, -28 )
+rotation = -0.0074843
+texture = ExtResource( 8 )
+
+[node name="Sprite18" type="Sprite" parent="items e props"]
+position = Vector2( 1384, -369 )
+rotation = -0.0074843
+texture = ExtResource( 8 )
+
+[node name="Sprite11" type="Sprite" parent="items e props"]
+position = Vector2( 655, -848 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite12" type="Sprite" parent="items e props"]
+position = Vector2( 913, -873 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite13" type="Sprite" parent="items e props"]
+position = Vector2( 911, -973 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite14" type="Sprite" parent="items e props"]
+position = Vector2( 911, -1047 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite15" type="Sprite" parent="items e props"]
+position = Vector2( 175, -709 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite16" type="Sprite" parent="items e props"]
+position = Vector2( 970, -458 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite19" type="Sprite" parent="items e props"]
+position = Vector2( 970, -458 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite28" type="Sprite" parent="items e props"]
+position = Vector2( 658, -471 )
+rotation = -0.0074843
+scale = Vector2( 0.499615, 0.508226 )
+texture = ExtResource( 11 )
+
+[node name="Sprite36" type="Sprite" parent="items e props"]
+position = Vector2( 658, -471 )
+rotation = -0.0074843
+scale = Vector2( 0.499615, 0.508226 )
+texture = ExtResource( 11 )
+
+[node name="Sprite37" type="Sprite" parent="items e props"]
+position = Vector2( 1221, -368 )
+rotation = -0.0074843
+scale = Vector2( 0.499615, 0.508226 )
+texture = ExtResource( 11 )
+
+[node name="Sprite21" type="Sprite" parent="items e props"]
+position = Vector2( 417.276, -565.128 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite24" type="Sprite" parent="items e props"]
+position = Vector2( 424.926, -143.894 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.71703 )
+texture = ExtResource( 11 )
+
+[node name="Sprite32" type="Sprite" parent="items e props"]
+position = Vector2( 971, 355 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite33" type="Sprite" parent="items e props"]
+position = Vector2( 1435, 288 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite25" type="Sprite" parent="items e props"]
+position = Vector2( 2124, -184 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite26" type="Sprite" parent="items e props"]
+position = Vector2( 2124, -184 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite27" type="Sprite" parent="items e props"]
+position = Vector2( 2131, 263 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite35" type="Sprite" parent="items e props"]
+position = Vector2( -91, -415 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.85837 )
+texture = ExtResource( 11 )
+
+[node name="Sprite22" type="Sprite" parent="items e props"]
+position = Vector2( 806, -963 )
+rotation = -0.0074843
+scale = Vector2( 2.09709, 3.33161 )
+texture = ExtResource( 11 )
+
+[node name="Sprite20" type="Sprite" parent="items e props"]
+position = Vector2( 855, -465 )
+rotation = -0.0074843
+scale = Vector2( 2.8156, 1.77811 )
+texture = ExtResource( 11 )
+
+[node name="Sprite17" type="Sprite" parent="items e props"]
+position = Vector2( 1420, -330 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite34" type="Sprite" parent="items e props"]
+position = Vector2( 459, -85 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="Sprite30" type="Sprite" parent="items e props"]
+position = Vector2( 914, 15 )
+rotation = -0.0074843
+texture = ExtResource( 11 )
+
+[node name="HUD" parent="." instance=ExtResource( 7 )]
+
+[node name="Background e Fallzone" type="Node2D" parent="."]
+position = Vector2( 136, 298 )
+
+[node name="Fallzone" type="Node2D" parent="Background e Fallzone"]
+
+[node name="Area2D" type="Area2D" parent="Background e Fallzone/Fallzone"]
+collision_layer = 0
+script = SubResource( 1 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 3028, 339 )
+shape = SubResource( 2 )
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 545, -149 )
+shape = SubResource( 4 )
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 149, -231 )
+shape = SubResource( 4 )
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 973, -148 )
+shape = SubResource( 5 )
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 1174, -177 )
+shape = SubResource( 6 )
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 1468, -212 )
+shape = SubResource( 7 )
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 957, -568 )
+shape = SubResource( 8 )
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 611, -653 )
+shape = SubResource( 9 )
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 224, -713 )
+shape = SubResource( 10 )
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Background e Fallzone/Fallzone/Area2D"]
+position = Vector2( 1347, -527 )
+shape = SubResource( 11 )
+
+[node name="goal" parent="Background e Fallzone/Fallzone/Area2D/CollisionShape2D10" instance=ExtResource( 1 )]
+position = Vector2( 682, 696 )
+
+[node name="Background" type="Node2D" parent="Background e Fallzone"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="Background e Fallzone/Background"]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Background e Fallzone/Background/ParallaxBackground"]
+motion_mirroring = Vector2( 700, 300 )
+
+[node name="Sprite" type="Sprite" parent="Background e Fallzone/Background/ParallaxBackground/ParallaxLayer"]
+modulate = Color( 0.807843, 0.807843, 0.807843, 1 )
+position = Vector2( 356, 137 )
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="TileMap" type="TileMap" parent="Background e Fallzone"]
+position = Vector2( 7, -16 )
+tile_set = ExtResource( 6 )
+cell_size = Vector2( 31, 31 )
+cell_quadrant_size = 30
+collision_layer = 8
+collision_mask = 3
+format = 1
+tile_data = PoolIntArray( -2883559, -1073741796, 0, -2883558, 27, 0, -2883557, 27, 0, -2883556, 29, 0, -2883555, 27, 0, -2883554, 27, 0, -2883553, 29, 0, -2818023, -1073741797, 0, -2818022, 31, 0, -2818021, 31, 0, -2818020, 32, 0, -2818019, 31, 0, -2818018, 31, 0, -2818017, 32, 0, -2752487, -1073741797, 0, -2752486, 31, 0, -2752485, 31, 0, -2752484, 32, 0, -2752483, 31, 0, -2752482, 31, 0, -2752481, 32, 0, -2686951, -1073741797, 0, -2686950, 31, 0, -2686949, 31, 0, -2686948, 32, 0, -2686947, 31, 0, -2686946, 31, 0, -2686945, 32, 0, -2621415, -1073741797, 0, -2621414, 31, 0, -2621413, 31, 0, -2621412, 32, 0, -2621411, 31, 0, -2621410, 31, 0, -2621409, 32, 0, -2555879, -1073741797, 0, -2555878, 31, 0, -2555877, 31, 0, -2555876, 32, 0, -2555875, 31, 0, -2555874, 31, 0, -2555873, 32, 0, -2490343, -1073741797, 0, -2490342, 31, 0, -2490341, 31, 0, -2490340, 32, 0, -2490339, 31, 0, -2490338, 31, 0, -2490337, 32, 0, -2424807, -1073741796, 0, -2424806, 31, 0, -2424805, 31, 0, -2424804, 32, 0, -2424803, 31, 0, -2424802, 31, 0, -2424801, 32, 0, -2359282, 28, 0, -2359281, 27, 0, -2359280, 27, 0, -2359279, 27, 0, -2359278, 27, 0, -2359277, 27, 0, -2359276, 27, 0, -2359275, 27, 0, -2359274, 27, 0, -2359273, 27, 0, -2359272, 27, 0, -2359271, 30, 0, -2359270, 30, 0, -2359269, 31, 0, -2359268, 32, 0, -2359267, 31, 0, -2359266, 31, 0, -2359265, 32, 0, -2293746, 30, 0, -2293745, 31, 0, -2293744, 31, 0, -2293743, 31, 0, -2293742, 31, 0, -2293741, 31, 0, -2293740, 31, 0, -2293739, 31, 0, -2293738, 31, 0, -2293737, 31, 0, -2293736, 31, 0, -2293735, 31, 0, -2293734, 31, 0, -2293733, 32, 0, -2293732, 32, 0, -2293731, 31, 0, -2293730, 31, 0, -2293729, 32, 0, -2228210, 30, 0, -2228209, 31, 0, -2228208, 31, 0, -2228207, 31, 0, -2228206, 31, 0, -2228205, 31, 0, -2228204, 31, 0, -2228203, 31, 0, -2228202, 31, 0, -2228201, 31, 0, -2228200, 31, 0, -2228199, 31, 0, -2228198, 31, 0, -2228197, 32, 0, -2228196, 32, 0, -2228195, 31, 0, -2228194, 31, 0, -2228193, 32, 0, -2162674, 30, 0, -2162673, 31, 0, -2162672, 31, 0, -2162671, 31, 0, -2162670, 31, 0, -2162669, 31, 0, -2162668, 31, 0, -2162667, 31, 0, -2162666, 31, 0, -2162665, 31, 0, -2162664, 31, 0, -2162663, 31, 0, -2162662, 31, 0, -2162661, 32, 0, -2162660, 32, 0, -2162659, 31, 0, -2162658, 31, 0, -2162657, 32, 0, -2031615, 28, 0, -2031614, 27, 0, -2031613, 27, 0, -2031612, 27, 0, -2031611, 29, 0, -1966079, 30, 0, -1966078, 31, 0, -1966077, 31, 0, -1966076, 31, 0, -1966075, 32, 0, -1900543, 30, 0, -1900542, 31, 0, -1900541, 28, 0, -1900540, 27, 0, -1900539, 27, 0, -1900538, 27, 0, -1900537, 29, 0, -1835007, 30, 0, -1835006, 31, 0, -1835005, 30, 0, -1835004, 31, 0, -1835003, 31, 0, -1835002, 31, 0, -1835001, 32, 0, -1769471, 30, 0, -1769470, 31, 0, -1769469, 30, 0, -1769468, 31, 0, -1769467, 31, 0, -1769466, 31, 0, -1769465, 32, 0, -1572853, 28, 0, -1572852, 27, 0, -1572851, 27, 0, -1572850, 27, 0, -1572849, 27, 0, -1572848, 29, 0, -1507317, 30, 0, -1507316, 31, 0, -1507315, 31, 0, -1507314, 31, 0, -1507313, 31, 0, -1507312, 32, 0, -1441781, 30, 0, -1441780, 31, 0, -1441779, 31, 0, -1441778, 31, 0, -1441777, 31, 0, -1441776, 32, 0, -1441770, 28, 0, -1441769, 27, 0, -1441768, 27, 0, -1441767, 27, 0, -1441766, 27, 0, -1441765, 29, 0, -1376234, 30, 0, -1376233, 31, 0, -1376232, 31, 0, -1376231, 31, 0, -1376230, 31, 0, -1376229, 32, 0, -1310686, 28, 0, -1310685, 27, 0, -1310684, 29, 0, -1245150, 30, 0, -1245149, 31, 0, -1245148, 32, 0, -1245147, 27, 0, -1245146, 27, 0, -1245145, 27, 0, -1245144, 27, 0, -1245143, 29, 0, -1179614, 33, 0, -1179613, 34, 0, -1179612, 35, 0, -1179611, 31, 0, -1179610, 31, 0, -1179609, 31, 0, -1179608, 31, 0, -1179607, 32, 0, -1179603, 28, 0, -1179602, 29, 0, -1048586, 28, 0, -1048585, 27, 0, -1048584, 27, 0, -1048583, 27, 0, -1048582, 27, 0, -1048581, 29, 0, -1114067, 30, 0, -1114066, 32, 0, -983050, 30, 0, -983049, 31, 0, -983048, 31, 0, -983047, 31, 0, -983046, 31, 0, -983045, 32, 0, -917514, 30, 0, -917513, 31, 0, -917512, 31, 0, -917511, 31, 0, -917510, 31, 0, -917509, 32, 0, -851978, 30, 0, -851977, 31, 0, -851976, 31, 0, -851975, 31, 0, -851974, 31, 0, -851973, 32, 0, -917452, 28, 0, -917451, 27, 0, -917450, 27, 0, -917449, 27, 0, -917448, 29, 0, -786442, 30, 0, -786441, 31, 0, -786440, 31, 0, -786439, 31, 0, -786438, 31, 0, -786437, 32, 0, -851916, 33, 0, -851915, 34, 0, -851914, 34, 0, -851913, 35, 0, -851912, 35, 0, -720906, 30, 0, -720905, 31, 0, -720904, 31, 0, -720903, 31, 0, -720902, 31, 0, -720901, 32, 0, -786383, 28, 0, -786382, 27, 0, -786381, 27, 0, -786380, 27, 0, -786379, 29, 0, -786378, 34, 0, -786377, 34, 0, -786376, 35, 0, -655370, 30, 0, -655369, 31, 0, -655368, 31, 0, -655367, 31, 0, -655366, 31, 0, -655365, 32, 0, -720847, 30, 0, -720846, 31, 0, -720845, 31, 0, -720844, 31, 0, -720843, 32, 0, -720842, 34, 0, -720841, 34, 0, -720840, 28, 0, -720839, 29, 0, -589834, 30, 0, -589833, 31, 0, -589832, 31, 0, -589831, 31, 0, -589830, 28, 0, -589829, 27, 0, -589828, 27, 0, -589827, 29, 0, -655360, 28, 0, -655359, 29, 0, -655353, 28, 0, -655352, 27, 0, -655351, 27, 0, -655350, 27, 0, -655349, 27, 0, -655348, 29, 0, -655328, 28, 0, -655327, 29, 0, -655311, 30, 0, -655310, 31, 0, -655309, 31, 0, -655308, 31, 0, -655307, 32, 0, -655306, 34, 0, -655305, 34, 0, -655304, 30, 0, -655303, 32, 0, -524298, 30, 0, -524297, 31, 0, -524296, 31, 0, -524295, 31, 0, -524294, 30, 0, -524293, 31, 0, -524292, 31, 0, -524291, 32, 0, -589824, 30, 0, -589823, 32, 0, -589817, 33, 0, -589816, 34, 0, -589815, 34, 0, -589814, 34, 0, -589813, 34, 0, -589812, 35, 0, -589792, 30, 0, -589791, 32, 0, -589785, 28, 0, -589784, 27, 0, -589783, 27, 0, -589782, 27, 0, -589781, 29, 0, -589775, 30, 0, -589774, 32, 0, -589773, 28, 0, -589772, 27, 0, -589771, 27, 0, -589770, 29, 0, -589769, 34, 0, -589768, 30, 0, -589767, 32, 0, -458762, 30, 0, -458761, 31, 0, -458760, 31, 0, -458759, 31, 0, -458758, 30, 0, -458757, 31, 0, -458756, 31, 0, -458755, 32, 0, -524288, 30, 0, -524287, 32, 0, -524281, 33, 0, -524280, 34, 0, -524279, 28, 0, -524278, 27, 0, -524277, 27, 0, -524276, 27, 0, -524275, 27, 0, -524274, 29, 0, -524265, 28, 0, -524264, 27, 0, -524263, 27, 0, -524262, 27, 0, -524261, 27, 0, -524260, 29, 0, -524256, 30, 0, -524255, 32, 0, -524249, 30, 0, -524248, 31, 0, -524247, 31, 0, -524246, 31, 0, -524245, 32, 0, -524239, 30, 0, -524238, 32, 0, -524237, 33, 0, -524236, 31, 0, -524235, 31, 0, -524234, 32, 0, -524233, 34, 0, -524232, 30, 0, -524231, 32, 0, -393222, 30, 0, -393221, 31, 0, -393220, 31, 0, -393219, 32, 0, -458752, 30, 0, -458751, 32, 0, -458745, 33, 0, -458744, 34, 0, -458743, 33, 0, -458742, 34, 0, -458741, 34, 0, -458740, 34, 0, -458739, 34, 0, -458738, 35, 0, -458729, 33, 0, -458728, 34, 0, -458727, 34, 0, -458726, 34, 0, -458725, 34, 0, -458724, 35, 0, -458720, 30, 0, -458719, 32, 0, -458713, 30, 0, -458712, 31, 0, -458711, 31, 0, -458710, 31, 0, -458709, 32, 0, -327686, 30, 0, -327685, 31, 0, -327684, 31, 0, -327683, 32, 0, -393216, 30, 0, -393215, 28, 0, -393214, 29, 0, -393209, 33, 0, -393208, 34, 0, -393207, 33, 0, -393206, 34, 0, -393205, 34, 0, -393204, 34, 0, -393203, 34, 0, -393202, 35, 0, -393196, 28, 0, -393195, 27, 0, -393194, 27, 0, -393193, 29, 0, -393192, 34, 0, -393191, 34, 0, -393190, 34, 0, -393189, 34, 0, -393188, 35, 0, -393184, 30, 0, -393183, 32, 0, -262150, 30, 0, -262149, 31, 0, -262148, 31, 0, -262147, 32, 0, -327680, 30, 0, -327679, 33, 0, -327678, 35, 0, -327660, 33, 0, -327659, 34, 0, -327658, 34, 0, -327657, 35, 0, -327656, 34, 0, -327655, 34, 0, -327654, 34, 0, -327653, 34, 0, -327652, 35, 0, -196615, 28, 0, -196614, 27, 0, -196613, 27, 0, -196612, 29, 0, -196611, 32, 0, -262144, 30, 0, -262143, 33, 0, -262142, 35, 0, -262124, 33, 0, -262123, 34, 0, -262122, 34, 0, -262121, 35, 0, -262075, 28, 0, -262074, 27, 0, -262073, 27, 0, -262072, 27, 0, -262071, 27, 0, -262070, 27, 0, -262069, 29, 0, -131078, 30, 0, -131077, 31, 0, -131076, 31, 0, -131075, 32, 0, -196608, 30, 0, -196607, 33, 0, -196606, 35, 0, -196539, 30, 0, -196538, 31, 0, -196537, 31, 0, -196536, 31, 0, -196535, 31, 0, -196534, 31, 0, -196533, 32, 0, -65542, 30, 0, -65541, 31, 0, -65540, 31, 0, -65539, 32, 0, -131072, 30, 0, -131071, 32, 0, -131003, 30, 0, -131002, 31, 0, -131001, 31, 0, -131000, 31, 0, -130999, 31, 0, -130998, 31, 0, -130997, 32, 0, -6, 30, 0, -5, 31, 0, -4, 31, 0, -3, 32, 0, -65536, 30, 0, -65535, 32, 0, -65467, 30, 0, -65466, 31, 0, -65465, 28, 0, -65464, 27, 0, -65463, 27, 0, -65462, 27, 0, -65461, 27, 0, -65460, 29, 0, 65530, 30, 0, 65531, 31, 0, 65532, 31, 0, 65533, 32, 0, 0, 30, 0, 1, 28, 0, 2, 27, 0, 3, 27, 0, 4, 27, 0, 5, 29, 0, 69, 30, 0, 70, 31, 0, 71, 30, 0, 72, 31, 0, 73, 31, 0, 74, 31, 0, 75, 32, 0, 76, 32, 0, 131066, 30, 0, 131067, 31, 0, 131068, 31, 0, 131069, 32, 0, 65536, 30, 0, 65537, 34, 0, 65538, 34, 0, 65539, 34, 0, 65540, 34, 0, 65541, 35, 0, 65605, 30, 0, 65606, 31, 0, 65607, 30, 0, 65608, 31, 0, 65609, 31, 0, 65610, 31, 0, 65611, 32, 0, 65612, 32, 0, 196602, 28, 0, 196603, 27, 0, 196604, 27, 0, 196605, 29, 0, 131141, 30, 0, 131142, 31, 0, 131143, 30, 0, 131144, 31, 0, 131145, 31, 0, 131146, 31, 0, 131147, 32, 0, 131148, 32, 0, 262138, 30, 0, 262139, 31, 0, 262140, 31, 0, 262141, 32, 0, 196677, 30, 0, 196678, 31, 0, 196679, 30, 0, 196680, 31, 0, 196681, 31, 0, 196682, 31, 0, 196683, 32, 0, 196684, 32, 0, 327674, 30, 0, 327675, 31, 0, 327676, 31, 0, 327677, 32, 0, 262199, 28, 0, 262200, 27, 0, 262201, 27, 0, 262202, 27, 0, 262203, 27, 0, 262204, 27, 0, 262205, 29, 0, 262212, 28, 0, 262213, 27, 0, 262214, 27, 0, 262215, 27, 0, 262216, 29, 0, 262217, 31, 0, 262218, 31, 0, 262219, 32, 0, 262220, 32, 0, 393208, 28, 0, 393209, 27, 0, 393210, 27, 0, 393211, 27, 0, 393212, 29, 0, 393213, 32, 0, 327731, 27, 0, 327735, 30, 0, 327736, 31, 0, 327737, 31, 0, 327738, 31, 0, 327739, 31, 0, 327740, 31, 0, 327741, 32, 0, 327748, 33, 0, 327749, 34, 0, 327750, 34, 0, 327751, 34, 0, 327752, 35, 0, 327753, 31, 0, 327754, 31, 0, 327755, 32, 0, 327756, 32, 0, 458744, 30, 0, 458745, 31, 0, 458746, 31, 0, 458747, 28, 0, 458748, 27, 0, 458749, 27, 0, 458750, 29, 0, 393250, 28, 0, 393251, 27, 0, 393252, 29, 0, 393267, 31, 0, 393271, 30, 0, 393272, 31, 0, 393273, 31, 0, 393274, 31, 0, 393275, 31, 0, 393276, 31, 0, 393277, 32, 0, 393284, 33, 0, 393285, 34, 0, 393286, 34, 0, 393287, 34, 0, 393288, 35, 0, 393289, 31, 0, 393290, 31, 0, 393291, 32, 0, 393292, 32, 0, 524280, 30, 0, 524281, 31, 0, 524282, 31, 0, 524283, 33, 0, 524284, 34, 0, 524285, 34, 0, 524286, 35, 0, 458786, 30, 0, 458787, 31, 0, 458788, 32, 0, 458793, 28, 0, 458794, 27, 0, 458795, 27, 0, 458796, 27, 0, 458797, 27, 0, 458798, 27, 0, 458799, 29, 0, 458803, 31, 0, 458807, 30, 0, 458808, 31, 0, 458809, 31, 0, 458810, 31, 0, 458811, 28, 0, 458812, 27, 0, 458813, 27, 0, 458814, 27, 0, 458815, 27, 0, 458816, 27, 0, 458817, 27, 0, 458818, 29, 0, 458820, 33, 0, 458821, 34, 0, 458822, 34, 0, 458823, 34, 0, 458824, 35, 0, 458825, 31, 0, 458826, 31, 0, 458827, 32, 0, 458828, 32, 0, 589816, 30, 0, 589817, 28, 0, 589818, 27, 0, 589819, 27, 0, 589820, 27, 0, 589821, 27, 0, 589822, 27, 0, 589823, 29, 0, 524298, 28, 0, 524299, 27, 0, 524300, 27, 0, 524301, 27, 0, 524302, 27, 0, 524303, 29, 0, 524309, 27, 0, 524322, 30, 0, 524323, 31, 0, 524324, 32, 0, 524329, 30, 0, 524330, 31, 0, 524331, 31, 0, 524332, 31, 0, 524333, 31, 0, 524334, 31, 0, 524335, 32, 0, 524339, 31, 0, 524343, 30, 0, 524344, 31, 0, 524345, 31, 0, 524346, 31, 0, 524347, 33, 0, 524348, 34, 0, 524349, 34, 0, 524350, 34, 0, 524351, 34, 0, 524352, 34, 0, 524353, 34, 0, 524354, 35, 0, 524356, 33, 0, 524357, 34, 0, 524358, 34, 0, 524359, 34, 0, 524360, 35, 0, 524361, 31, 0, 524362, 31, 0, 524363, 32, 0, 524364, 32, 0, 655352, 30, 0, 655353, 30, 0, 655354, 31, 0, 655355, 31, 0, 655356, 31, 0, 655357, 31, 0, 655358, 31, 0, 655359, 27, 0, 589824, 27, 0, 589825, 27, 0, 589826, 27, 0, 589827, 29, 0, 589834, 30, 0, 589835, 31, 0, 589836, 31, 0, 589837, 31, 0, 589838, 31, 0, 589839, 32, 0, 589845, 31, 0, 589858, 30, 0, 589859, 31, 0, 589860, 32, 0, 589875, 31, 0, 589879, 30, 0, 589880, 31, 0, 589881, 31, 0, 589882, 31, 0, 589883, 33, 0, 589884, 34, 0, 589885, 34, 0, 589886, 28, 0, 589887, 27, 0, 589888, 27, 0, 589889, 27, 0, 589890, 27, 0, 589891, 27, 0, 589892, 27, 0, 589893, 29, 0, 589894, 34, 0, 589895, 34, 0, 589896, 35, 0, 589897, 31, 0, 589898, 31, 0, 589899, 32, 0, 589900, 32, 0, 720888, 30, 0, 720889, 33, 0, 720890, 34, 0, 720891, 34, 0, 720892, 34, 0, 720893, 34, 0, 720894, 35, 0, 720895, 30, 0, 655360, 31, 0, 655361, 31, 0, 655362, 31, 0, 655363, 32, 0, 655370, 30, 0, 655371, 31, 0, 655372, 31, 0, 655373, 31, 0, 655374, 31, 0, 655375, 32, 0, 655381, 31, 0, 655386, 28, 0, 655387, 27, 0, 655388, 27, 0, 655389, 27, 0, 655390, 27, 0, 655391, 27, 0, 655392, 29, 0, 655394, 30, 0, 655395, 31, 0, 655396, 32, 0, 655411, 31, 0, 655415, 30, 0, 655416, 31, 0, 655417, 31, 0, 655418, 31, 0, 655419, 33, 0, 655420, 34, 0, 655421, 34, 0, 655422, 30, 0, 655423, 31, 0, 655424, 31, 0, 655425, 31, 0, 655426, 31, 0, 655427, 31, 0, 655428, 31, 0, 655429, 32, 0, 655430, 34, 0, 655431, 34, 0, 655432, 35, 0, 655433, 31, 0, 655434, 31, 0, 655435, 32, 0, 655436, 32, 0, 786424, 30, 0, 786425, 33, 0, 786426, 34, 0, 786427, 34, 0, 786428, 34, 0, 786429, 34, 0, 786430, 35, 0, 786431, 30, 0, 720896, 31, 0, 720897, 31, 0, 720898, 31, 0, 720899, 32, 0, 720906, 30, 0, 720907, 31, 0, 720908, 31, 0, 720909, 31, 0, 720910, 31, 0, 720911, 32, 0, 720917, 31, 0, 720922, 30, 0, 720923, 31, 0, 720924, 31, 0, 720925, 31, 0, 720926, 31, 0, 720927, 31, 0, 720928, 32, 0, 720930, 30, 0, 720931, 31, 0, 720932, 32, 0, 720947, 31, 0, 720951, 30, 0, 720952, 31, 0, 720953, 31, 0, 720954, 31, 0, 720955, 33, 0, 720956, 34, 0, 720957, 34, 0, 720958, 30, 0, 720959, 31, 0, 720960, 31, 0, 720961, 31, 0, 720962, 31, 0, 720963, 31, 0, 720964, 31, 0, 720965, 32, 0, 720966, 34, 0, 720967, 34, 0, 720968, 35, 0, 720969, 31, 0, 720970, 31, 0, 720971, 32, 0, 720972, 32, 0, 851960, 30, 0, 851961, 34, 0, 851962, 34, 0, 851963, 34, 0, 851964, 34, 0, 851965, 34, 0, 851966, 35, 0, 851967, 30, 0, 786432, 31, 0, 786433, 31, 0, 786434, 31, 0, 786435, 32, 0, 786442, 30, 0, 786443, 31, 0, 786444, 31, 0, 786445, 31, 0, 786446, 31, 0, 786447, 32, 0, 786453, 31, 0, 786458, 30, 0, 786459, 31, 0, 786460, 31, 0, 786461, 31, 0, 786462, 31, 0, 786463, 31, 0, 786464, 32, 0, 786466, 30, 0, 786467, 31, 0, 786468, 32, 0, 786483, 31, 0, 786487, 30, 0, 786488, 31, 0, 786489, 31, 0, 786490, 31, 0, 786491, 33, 0, 786492, 34, 0, 786493, 34, 0, 786494, 30, 0, 786495, 31, 0, 786496, 31, 0, 786497, 31, 0, 786498, 31, 0, 786499, 31, 0, 786500, 31, 0, 786501, 32, 0, 786502, 34, 0, 786503, 34, 0, 786504, 35, 0, 786505, 31, 0, 786506, 31, 0, 786507, 32, 0, 786508, 32, 0, 851994, 30, 0, 851995, 31, 0, 851996, 31, 0, 851997, 31, 0, 851998, 31, 0, 851999, 31, 0, 852000, 32, 0, 852002, 30, 0, 852003, 31, 0, 852004, 32, 0 )
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="ENEMY" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 584, -480 )
+
+[node name="ENEMY2" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 925, -421 )
+
+[node name="ENEMY3" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 1852, -168 )
+
+[node name="ENEMY4" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 1430, -18 )
+
+[node name="ENEMY5" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 972, 10 )
+
+[node name="ENEMY6" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 479, -64 )
+
+[node name="ENEMY7" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 547, 505 )
+
+[node name="ENEMY8" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 1532, 461 )
+
+[node name="ENEMY9" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 1926, 372 )
+
+[node name="ENEMY10" parent="Node2D" instance=ExtResource( 4 )]
+position = Vector2( 1054, 560 )
+
+[node name="Player" parent="." instance=ExtResource( 3 )]
+position = Vector2( 727, -859 )
+
+[node name="Camera2D" parent="Player" index="0"]
+zoom = Vector2( 0.7, 0.7 )
+drag_margin_left = 0.19
+drag_margin_top = 0.49
+drag_margin_right = 0.22
+drag_margin_bottom = 0.1
+
+[node name="Almas" type="Node2D" parent="."]
+
+[node name="almas" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 530, -537 )
+
+[node name="almas2" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1054, -417 )
+
+[node name="almas5" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1129, -389 )
+
+[node name="almas6" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1655, -291 )
+
+[node name="almas7" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1711, -249 )
+
+[node name="almas8" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1757, -193 )
+
+[node name="almas9" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1618, -86 )
+
+[node name="almas10" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1547, -46 )
+
+[node name="almas11" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1277, -62 )
+
+[node name="almas12" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 1277, -62 )
+
+[node name="almas13" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 746, 59 )
+
+[node name="almas14" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 698, 21 )
+
+[node name="almas15" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 632, 2 )
+
+[node name="almas16" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 331, -70 )
+
+[node name="almas17" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 273, -101 )
+
+[node name="almas18" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 214, -67 )
+
+[node name="almas19" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 118, 90 )
+
+[node name="almas26" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 119, 52 )
+
+[node name="almas27" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 118, 13 )
+
+[node name="almas20" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 117, 117 )
+
+[node name="almas21" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 116, 153 )
+
+[node name="almas22" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 116, 197 )
+
+[node name="almas23" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 117, 242 )
+
+[node name="almas24" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 116, 329 )
+
+[node name="almas25" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 115, 287 )
+
+[node name="almas3" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 479, -592 )
+
+[node name="almas4" parent="Almas" instance=ExtResource( 9 )]
+position = Vector2( 423, -642 )
+
+[node name="transtion_in" parent="." instance=ExtResource( 13 )]
+
+[node name="transtion_out" parent="." instance=ExtResource( 14 )]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 15 )
+autoplay = true
+
+[editable path="Player"]

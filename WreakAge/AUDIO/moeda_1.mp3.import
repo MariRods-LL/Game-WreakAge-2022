@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/moeda_1.mp3-1b7dbb100c05f85fbad6bbbfd0abbcda.mp3str"
+
+[deps]
+
+source_file="res://AUDIO/moeda_1.mp3"
+dest_files=[ "res://.import/moeda_1.mp3-1b7dbb100c05f85fbad6bbbfd0abbcda.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/esferas.wav-c545ffc8b221ebc84d8b00de34155a28.sample"
+
+[deps]
+
+source_file="res://AUDIO/esferas.wav"
+dest_files=[ "res://.import/esferas.wav-c545ffc8b221ebc84d8b00de34155a28.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

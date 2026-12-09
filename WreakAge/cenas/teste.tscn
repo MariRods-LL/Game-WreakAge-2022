@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://cenas/tile.tres" type="TileSet" id=1]
+[ext_resource path="res://cenas/cannon.tscn" type="PackedScene" id=2]
+[ext_resource path="res://cenas/player.tscn" type="PackedScene" id=3]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource( 1 )
+cell_size = Vector2( 32, 32 )
+collision_layer = 8
+collision_mask = 9
+format = 1
+tile_data = PoolIntArray( 0, 9, 0, 1, 10, 0, 2, 10, 0, 3, 10, 0, 4, 10, 0, 5, 10, 0, 6, 10, 0, 7, 10, 0, 8, 10, 0, 9, 10, 0, 10, 10, 0, 11, 10, 0, 12, 11, 0, 65536, 13, 0, 65548, 13, 0, 131072, 13, 0, 131084, 13, 0, 262142, 9, 0, 262143, 10, 0, 196608, 10, 0, 196609, 10, 0, 196610, 10, 0, 196611, 10, 0, 196612, 10, 0, 196613, 10, 0, 196614, 10, 0, 196615, 10, 0, 196616, 10, 0, 196617, 10, 0, 196618, 10, 0, 196619, 10, 0, 196620, 10, 0, 196621, 11, 0, 262144, 13, 0, 262156, 13, 0, 327680, 13, 0, 327692, 13, 0, 393216, 13, 0, 393228, 13, 0, 458752, 13, 0, 458764, 13, 0, 589822, 9, 0, 589823, 10, 0, 524288, 10, 0, 524289, 10, 0, 524290, 10, 0, 524291, 10, 0, 524292, 10, 0, 524293, 10, 0, 524294, 10, 0, 524295, 10, 0, 524296, 10, 0, 524297, 10, 0, 524298, 10, 0, 524299, 10, 0, 524300, 10, 0, 524301, 11, 0 )
+
+[node name="cannon" parent="." instance=ExtResource( 2 )]
+position = Vector2( 219, 229 )
+
+[node name="Player" parent="." instance=ExtResource( 3 )]
+position = Vector2( -35, 149 )

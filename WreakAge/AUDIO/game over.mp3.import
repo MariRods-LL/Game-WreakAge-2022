@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/game over.mp3-a34bf69dde6c0b17d90e15d93447bd47.mp3str"
+
+[deps]
+
+source_file="res://AUDIO/game over.mp3"
+dest_files=[ "res://.import/game over.mp3-a34bf69dde6c0b17d90e15d93447bd47.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

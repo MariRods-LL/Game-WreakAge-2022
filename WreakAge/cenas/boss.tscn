@@ -1,0 +1,178 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://SPRITES/ENEMY/BOSS/bossnormal.png" type="Texture" id=1]
+[ext_resource path="res://cenas/bossatk.tres" type="Animation" id=2]
+[ext_resource path="res://SCRIPTS/Boss.gd" type="Script" id=3]
+[ext_resource path="res://SPRITES/ENEMY/BOSS/bosshit.png" type="Texture" id=4]
+[ext_resource path="res://AUDIO/hit_1.mp3" type="AudioStream" id=5]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 10.6695, 12.6088 )
+
+[sub_resource type="Animation" id=2]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ ExtResource( 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 1 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=5]
+resource_name = "hit"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ ExtResource( 4 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ ExtResource( 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("Sprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 1 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Sprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ 0 ]
+}
+
+[sub_resource type="RectangleShape2D" id=6]
+extents = Vector2( 10.9503, 13.8389 )
+
+[sub_resource type="RectangleShape2D" id=7]
+extents = Vector2( 11.7927, 15.069 )
+
+[node name="Boss" type="Node2D"]
+scale = Vector2( 1.78077, 1.62585 )
+
+[node name="boss" type="KinematicBody2D" parent="."]
+collision_layer = 0
+collision_mask = 6144
+script = ExtResource( 3 )
+
+[node name="Sprite" type="Sprite" parent="boss"]
+texture = ExtResource( 1 )
+
+[node name="collison" type="CollisionShape2D" parent="boss"]
+position = Vector2( 1.12311, 0.307531 )
+shape = SubResource( 1 )
+disabled = true
+
+[node name="anim" type="AnimationPlayer" parent="boss"]
+autoplay = "idle"
+anims/RESET = SubResource( 2 )
+anims/attack = ExtResource( 2 )
+anims/hit = SubResource( 5 )
+anims/idle = SubResource( 4 )
+
+[node name="Area2D" type="Area2D" parent="boss"]
+collision_layer = 0
+collision_mask = 6144
+
+[node name="collision" type="CollisionShape2D" parent="boss/Area2D"]
+position = Vector2( 0.842332, 0.922594 )
+shape = SubResource( 6 )
+
+[node name="hit" type="AudioStreamPlayer2D" parent="boss"]
+stream = ExtResource( 5 )
+
+[node name="Area2D2" type="Area2D" parent="boss"]
+collision_layer = 16384
+collision_mask = 16384
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boss/Area2D2"]
+position = Vector2( 0.561554, 0.922594 )
+shape = SubResource( 7 )
+
+[connection signal="area_entered" from="boss/Area2D" to="boss" method="_on_Area2D_area_entered"]
+[connection signal="area_entered" from="boss/Area2D2" to="boss" method="_on_Area2D2_area_entered"]

@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://SPRITES/BACKGROUND/fogo3.png" type="Texture" id=1]
+[ext_resource path="res://SPRITES/BACKGROUND/fogo2.png" type="Texture" id=2]
+[ext_resource path="res://SPRITES/BACKGROUND/fogo1.png" type="Texture" id=3]
+
+[sub_resource type="SpriteFrames" id=1]
+animations = [ {
+"frames": [ ExtResource( 3 ), ExtResource( 2 ), ExtResource( 1 ) ],
+"loop": true,
+"name": "fogo",
+"speed": 5.0
+} ]
+
+[node name="Area2D" type="Area2D"]
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="."]
+frames = SubResource( 1 )
+animation = "fogo"
+frame = 2
+playing = true

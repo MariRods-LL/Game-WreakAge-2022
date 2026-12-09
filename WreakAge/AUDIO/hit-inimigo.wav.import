@@ -1,0 +1,21 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/hit-inimigo.wav-e7b51e3913f9aab2af52e281e4b17ada.sample"
+
+[deps]
+
+source_file="res://AUDIO/hit-inimigo.wav"
+dest_files=[ "res://.import/hit-inimigo.wav-e7b51e3913f9aab2af52e281e4b17ada.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop=false
+compress/mode=0

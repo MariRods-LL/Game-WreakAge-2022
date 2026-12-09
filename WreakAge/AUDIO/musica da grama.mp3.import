@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/musica da grama.mp3-9da46c0211bb99dbcba0067afe0537e2.mp3str"
+
+[deps]
+
+source_file="res://AUDIO/musica da grama.mp3"
+dest_files=[ "res://.import/musica da grama.mp3-9da46c0211bb99dbcba0067afe0537e2.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0
