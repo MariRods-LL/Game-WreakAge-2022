@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-# Game-WreakAge-2022
-2D desktop platform game (Windows)
-=======
+
 # WreakAGE
 
 **[Português](#português) | [English](#english)**
