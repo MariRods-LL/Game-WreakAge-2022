@@ -11,7 +11,6 @@
 
 WreakAGE é um jogo de plataforma 2D que desenvolvi entre 2022 e 2023, durante meus estudos no ensino técnico. Este foi um projeto de aprendizado, no qual pude colocar em prática conceitos de programação, lógica de jogos e desenvolvimento utilizando a Godot Engine.
 
-O projeto foi uma oportunidade de experimentar a criação de personagens, fases, inimigos, obstáculos, interface e diferentes mecânicas de gameplay. Neste repositório, compartilho o resultado desse período de estudos como parte da minha trajetória de aprendizado em desenvolvimento de software e jogos.
 
 ## Demonstração e execução
 
@@ -95,7 +94,7 @@ Com este projeto, pude praticar e desenvolver conhecimentos em:
 
 ## Contexto acadêmico
 
-Desenvolvi WreakAGE como um projeto de aprendizado durante o ensino técnico, entre 2022 e 2023. O objetivo principal foi estudar e experimentar o desenvolvimento de jogos 2D, aplicando na prática os conhecimentos que estava adquirindo.
+Desenvolvi WreakAGE com mais 4 integrantes que contribuíram o projeto como aprendizado durante o ensino técnico, no ano de 2022. O objetivo principal foi estudar e finalizar a matricula de desenvolvimento de jogos 2D, aplicando na prática os conhecimentos que estava adquirindo.
 
 Compartilho este projeto como registro dessa etapa da minha formação e da minha evolução na área de desenvolvimento.
 
@@ -106,8 +105,6 @@ Compartilho este projeto como registro dessa etapa da minha formação e da minh
 ## About the project
 
 WreakAGE is a 2D platform game I developed between 2022 and 2023 while studying in a technical education program. This was a learning project where I put programming, game logic, and game development concepts into practice using the Godot Engine.
-
-It gave me the opportunity to experiment with creating characters, levels, enemies, obstacles, user interfaces, and different gameplay mechanics. I am sharing this repository as part of my learning journey in software and game development.
 
 ## Demo and how to run
 
@@ -190,8 +187,6 @@ Through this project, I had the opportunity to practice and improve my knowledge
 - Exporting a game for Windows.
 
 ## Academic background
-
-I developed WreakAGE as a learning project during my technical studies, between 2022 and 2023. My main goal was to study and experiment with 2D game development while applying the knowledge I was acquiring.
+I developed WreakAGE with 4 other members who contributed to the project as learning during technical education in 2022. The main goal was to study and complete the enrollment in 2D game development, applying the knowledge I was acquiring in practice.
 
 I am sharing this project as a record of that stage of my education and my growth as a developer.
->>>>>>> fc67997 (first commit)
