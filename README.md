@@ -1,7 +1,12 @@
 
 # WreakAGE
 <img width="1359" height="710" alt="Pintsceen" src="https://github.com/user-attachments/assets/316f90b8-14c2-49f6-8406-39dc2d6691c3" />
+<center> Baixe a pasta WearkAge e execute .exe para jogar!  |  Download the WearkAge folder and run .exe to play! <br>
+(Available only for Windows)</center>
 
+
+
+                              
 **[Português](#português) | [English](#english)**
 
 ---
