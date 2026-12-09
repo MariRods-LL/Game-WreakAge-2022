@@ -27,8 +27,6 @@ WreakAge/
 └── WreakAGE.exe
 ```
 
-Não é necessário abrir o projeto pela Godot para experimentar essa versão compilada.
-
 ## Funcionalidades
 
 Durante o desenvolvimento, trabalhei em funcionalidades como:
@@ -120,8 +118,6 @@ To try the already compiled version of the game on Windows, **download only the 
 WreakAge/
 └── WreakAGE.exe
 ```
-
-You do not need to open the project in Godot to try this compiled version.
 
 ## Features
 
