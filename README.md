@@ -98,7 +98,7 @@ Com este projeto, pude praticar e desenvolver conhecimentos em:
 
 ## Contexto acadêmico
 
-Desenvolvi WreakAGE com mais 4 integrantes que contribuíram o projeto como aprendizado durante o ensino técnico, no ano de 2022. O objetivo principal foi estudar e finalizar a matricula de desenvolvimento de jogos 2D, aplicando na prática os conhecimentos que estava adquirindo.
+Desenvolvi WreakAGE com mais 4 integrantes que contribuíram o projeto como aprendizado durante o ensino técnico, no ano de 2022. O objetivo principal foi estudar e finalizar a matricula de desenvolvimento de jogos, aplicando na prática os conhecimentos que estava adquirindo.
 
 Compartilho este projeto como registro dessa etapa da minha formação e da minha evolução na área de desenvolvimento.
 
@@ -189,6 +189,6 @@ Through this project, I had the opportunity to practice and improve my knowledge
 - Exporting a game for Windows.
 
 ## Academic background
-I developed WreakAGE with 4 other members who contributed to the project as learning during technical education in 2022. The main goal was to study and complete the enrollment in 2D game development, applying the knowledge I was acquiring in practice.
+I developed WreakAGE with 4 other members who contributed to the project as learning during technical education in 2022. The main goal was to study and complete the enrollment in game development, applying the knowledge I was acquiring in practice.
 
 I am sharing this project as a record of that stage of my education and my growth as a developer.
