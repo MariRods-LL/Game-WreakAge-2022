@@ -15,7 +15,7 @@
 
 ## Sobre o projeto
 
-WreakAGE é um jogo de plataforma 2D que desenvolvi entre 2022 e 2023, durante meus estudos no ensino técnico. Este foi um projeto de aprendizado, no qual pude colocar em prática conceitos de programação, lógica de jogos e desenvolvimento utilizando a Godot Engine.
+WreakAGE é um jogo de plataforma 2D que desenvolvi com mais de 4 membros entre 2022 e 2023, durante meus estudos no ensino técnico. Este foi um projeto de aprendizado, no qual pude colocar em prática conceitos de programação, lógica de jogos e desenvolvimento utilizando a Godot Engine.
 
 
 ## Demonstração e execução
@@ -29,12 +29,12 @@ WreakAge/
 
 ## Funcionalidades
 
-Durante o desenvolvimento, trabalhei em funcionalidades como:
+Durante o desenvolvimento, trabalhamos em funcionalidades como:
 
 - Menu inicial.
 - Movimentação lateral e salto do personagem.
 - Animações para diferentes estados do personagem.
-- Sistema de vidas, dano e invencibilidade temporária.
+- Sistema de vidas e dano.
 - Inimigos e chefe.
 - Itens coletáveis e pontuação.
 - Armadilhas, obstáculos e plataformas.
@@ -50,10 +50,8 @@ Durante o desenvolvimento, trabalhei em funcionalidades como:
 |---|---|
 | Godot Engine 3.x | Engine utilizada no desenvolvimento |
 | GDScript | Linguagem de programação dos scripts |
-| Cenas `.tscn` | Organização de personagens, fases, interface e objetos |
-| Recursos `.tres` | Configurações e recursos reutilizáveis |
-| Sprites 2D | Personagens, cenários, itens e inimigos |
-| Áudio | Músicas e efeitos sonoros |
+| Pixilart | Personagens, cenários, itens e inimigos |
+| SoundTrap | Músicas e efeitos sonoros |
 
 O projeto utiliza APIs características do Godot 3, como `KinematicBody2D`, `yield`, `Tween.interpolate_property()` e `PackedScene.instance()`.
 
@@ -108,7 +106,7 @@ Compartilho este projeto como registro dessa etapa da minha formação e da minh
 
 ## About the project
 
-WreakAGE is a 2D platform game I developed between 2022 and 2023 while studying in a technical education program. This was a learning project where I put programming, game logic, and game development concepts into practice using the Godot Engine.
+WreakAGE is a 2D platform game I developed with more than 4 members between 2022 and 2023, during my studies in technical education. This was a learning project, in which I was able to put into practice concepts of programming, game logic, and development using Godot Engine.
 
 ## Demo and how to run
 
@@ -121,12 +119,12 @@ WreakAge/
 
 ## Features
 
-During development, I worked on features such as:
+During development, we worked on features such as:
 
 - Main menu.
 - Character movement and jumping.
 - Character animations for different states.
-- Health, damage, and temporary invincibility systems.
+- Health and damage.
 - Enemies and a boss fight.
 - Collectible items and scoring.
 - Traps, obstacles, and platforms.
@@ -142,10 +140,8 @@ During development, I worked on features such as:
 |---|---|
 | Godot Engine 3.x | Game engine used for development |
 | GDScript | Scripting language |
-| `.tscn` scenes | Organization of characters, levels, UI, and objects |
-| `.tres` resources | Reusable resources and configurations |
-| 2D sprites | Characters, environments, items, and enemies |
-| Audio | Music and sound effects |
+| Pixilart | Characters, environments, items, and enemies |
+| SoundTrap | Music and sound effects |
 
 The project uses APIs commonly associated with Godot 3, such as `KinematicBody2D`, `yield`, `Tween.interpolate_property()`, and `PackedScene.instance()`.
 
