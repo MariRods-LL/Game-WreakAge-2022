@@ -86,7 +86,6 @@ Com este projeto, pude praticar e desenvolver conhecimentos em:
 - Organização de cenas e nós na Godot.
 - Movimentação de personagens e aplicação de gravidade.
 - Detecção de colisões e áreas de interação.
-- Comunicação entre nós e utilização de sinais.
 - Controle de animações.
 - Implementação de mecânicas de jogo.
 - Criação e organização de fases.
